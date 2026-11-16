@@ -1,0 +1,15 @@
+<!-- @dsCard group="Game" height=360 subtitle="Statuses and progress" -->
+<!doctype html>
+<html><head><meta charset="utf-8"></head>
+<body>
+<div id="root" style="padding:20px"></div>
+<script>
+(function () {
+  var ds = window.FavoriteGameGauntletDesignSystem_3912aa;
+  var h = React.createElement;
+  function row() { return h('div', { style: { display: 'flex', gap: 12, alignItems: 'center', flexWrap: 'wrap' } }, Array.prototype.slice.call(arguments)); }
+  ReactDOM.createRoot(document.getElementById('root')).render(row(h(ds.GameCard,{title:'Hollow Knight',platform:'Switch',status:'playing',progress:62,hours:24,reward:3,player:'Маша',playerColor:'var(--player-2)',style:{width:240}}),h(ds.GameCard,{title:'Celeste',platform:'PC',status:'done',progress:100,hours:9,reward:2,player:'Илья',playerColor:'var(--player-4)',style:{width:240}}),h(ds.GameCard,{title:'Hades',platform:'PS5',status:'backlog',style:{width:240}})));
+  
+})();
+</script>
+</body></html>

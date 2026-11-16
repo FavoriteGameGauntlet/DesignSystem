@@ -1,0 +1,30 @@
+/* Favorite Game Gauntlet — component stylesheet. Loaded after tokens.css. */
+/* Self-hosted OFL substitutes (variable, Latin + Cyrillic) — the wordmark is outlined paths; no brand font files were provided. Same faces as tokens.json type.fonts. */
+@font-face{font-family:'Exo 2';font-style:normal;font-weight:100 900;font-display:swap;src:url('../fonts/Exo2.woff2') format('woff2')}
+@font-face{font-family:'Exo 2';font-style:italic;font-weight:100 900;font-display:swap;src:url('../fonts/Exo2-Italic.woff2') format('woff2')}
+@font-face{font-family:'Onest';font-style:normal;font-weight:100 900;font-display:swap;src:url('../fonts/Onest.woff2') format('woff2')}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:100 800;font-display:swap;src:url('../fonts/JetBrainsMono.woff2') format('woff2')}
+
+/* Type roles — shorthand composites the components read as `font: var(--type-body)` */
+:root{
+--type-display:800 var(--fs-56)/var(--lh-tight) var(--font-display);
+--type-h1:800 var(--fs-40)/var(--lh-tight) var(--font-display);
+--type-h2:700 var(--fs-32)/var(--lh-snug) var(--font-display);
+--type-h3:700 var(--fs-24)/var(--lh-snug) var(--font-display);
+--type-h4:700 var(--fs-18)/var(--lh-snug) var(--font-display);
+--type-body-lg:400 var(--fs-18)/var(--lh-relaxed) var(--font-body);
+--type-body:400 var(--fs-16)/var(--lh-normal) var(--font-body);
+--type-body-sm:400 var(--fs-14)/var(--lh-normal) var(--font-body);
+--type-caption:500 var(--fs-12)/var(--lh-normal) var(--font-body);
+--type-label:700 var(--fs-12)/1 var(--font-display);
+--type-stat:800 var(--fs-32)/1 var(--font-display);
+--type-mono:500 var(--fs-13)/var(--lh-normal) var(--font-mono);
+}
+
+/* Base */
+html,body{margin:0;background:var(--surface-page);color:var(--text-body);font:var(--type-body);-webkit-font-smoothing:antialiased}
+*,*::before,*::after{box-sizing:border-box}
+a{color:var(--text-strong);text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:3px}
+a:hover{color:var(--amber-700);text-decoration-color:var(--amber-700)}
+[data-theme="dark"] a:hover{color:var(--accent)}
+:focus-visible{outline:none;box-shadow:var(--shadow-focus)}

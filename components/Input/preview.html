@@ -1,0 +1,15 @@
+<!-- @dsCard group="Forms" height=190 subtitle="Label, icon, hint and error" -->
+<!doctype html>
+<html><head><meta charset="utf-8"></head>
+<body>
+<div id="root" style="padding:20px"></div>
+<script>
+(function () {
+  var ds = window.FavoriteGameGauntletDesignSystem_3912aa;
+  var h = React.createElement;
+  function row() { return h('div', { style: { display: 'flex', gap: 12, alignItems: 'center', flexWrap: 'wrap' } }, Array.prototype.slice.call(arguments)); }
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div',{style:{display:'flex',gap:16,flexWrap:'wrap'}},h('div',{style:{width:240}},h(ds.Input,{label:'Название игры',icon:'search',placeholder:'Hades, Celeste…'})),h('div',{style:{width:240}},h(ds.Input,{label:'Часы',hint:'Примерно, можно округлить',defaultValue:'24'})),h('div',{style:{width:240}},h(ds.Input,{label:'Имя',error:'Введите имя',defaultValue:''}))));
+  
+})();
+</script>
+</body></html>

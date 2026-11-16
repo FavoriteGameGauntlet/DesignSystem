@@ -1,0 +1,15 @@
+<!-- @dsCard group="Forms" height=150 subtitle="Native select with label" -->
+<!doctype html>
+<html><head><meta charset="utf-8"></head>
+<body>
+<div id="root" style="padding:20px"></div>
+<script>
+(function () {
+  var ds = window.FavoriteGameGauntletDesignSystem_3912aa;
+  var h = React.createElement;
+  function row() { return h('div', { style: { display: 'flex', gap: 12, alignItems: 'center', flexWrap: 'wrap' } }, Array.prototype.slice.call(arguments)); }
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div',{style:{display:'flex',gap:16,flexWrap:'wrap'}},h('div',{style:{width:240}},h(ds.Select,{label:'Платформа',options:['PC','PS5','Switch']})),h('div',{style:{width:240}},h(ds.Select,{label:'Статус',hint:'Можно изменить позже',placeholder:'Выберите',options:[{value:'b',label:'Бэклог'},{value:'p',label:'В процессе'}]}))));
+  
+})();
+</script>
+</body></html>

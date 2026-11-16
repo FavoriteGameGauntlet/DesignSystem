@@ -1,0 +1,15 @@
+<!-- @dsCard group="Feedback" height=170 subtitle="Sizes, labels and player colours" -->
+<!doctype html>
+<html><head><meta charset="utf-8"></head>
+<body>
+<div id="root" style="padding:20px"></div>
+<script>
+(function () {
+  var ds = window.FavoriteGameGauntletDesignSystem_3912aa;
+  var h = React.createElement;
+  function row() { return h('div', { style: { display: 'flex', gap: 12, alignItems: 'center', flexWrap: 'wrap' } }, Array.prototype.slice.call(arguments)); }
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div',{style:{display:'flex',flexDirection:'column',gap:18,maxWidth:420}},h(ds.ProgressBar,{value:62,label:'Прогресс',showValue:true}),h(ds.ProgressBar,{value:35,color:'var(--player-2)',size:'lg'}),h(ds.ProgressBar,{value:80,color:'var(--player-4)',size:'sm'})));
+  
+})();
+</script>
+</body></html>
