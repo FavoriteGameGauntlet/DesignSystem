@@ -1,0 +1,38 @@
+{
+	"name": "fgg-design-system",
+	"version": "0.1.0",
+	"type": "module",
+	"engines": {
+		"node": "24.13.1",
+		"npm": "11.17.0"
+	},
+	"files": [
+		"dist"
+	],
+	"main": "./dist/fgg-design-system.js",
+	"module": "./dist/fgg-design-system.js",
+	"types": "./dist/types/index.d.ts",
+	"exports": {
+		".": {
+			"types": "./dist/types/index.d.ts",
+			"import": "./dist/fgg-design-system.js"
+		},
+		"./style.css": "./dist/fgg-design-system.css"
+	},
+	"scripts": {
+		"dev": "vite",
+		"build": "vue-tsc --noEmit && vite build && vue-tsc -p tsconfig.build.json",
+		"typecheck": "vue-tsc --noEmit"
+	},
+	"peerDependencies": {
+		"vue": "^3.5.28"
+	},
+	"devDependencies": {
+		"@types/node": "24.1.0",
+		"@vitejs/plugin-vue": "^6.0.3",
+		"typescript": "~5.9.3",
+		"vite": "^7.3.0",
+		"vue": "^3.5.28",
+		"vue-tsc": "^3.2.1"
+	}
+}

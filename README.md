@@ -11,9 +11,10 @@ Product surface assumed: one event web app (map, personal game list, leaderboard
 
 ## Index
 - `tokens.json` — every colour (light and dark), type style, space, radius, shadow and timing token, each with a usage note; `tokens.css` is compiled from it
-- `components/bundle.css` — the `@font-face` rules for the self-hosted fonts, the `--type-*` role shorthands and the base rules (page colours, links, focus ring)
-- The foundation specimens (Colors, Type, Spacing) are the page's Colors, Typography and Spacing views; the Brand specimens are the `Logo` and `HexMotif` previews.
-- `components/` — React primitives (see list below), one `preview.html` and `README.md` per component folder
+- `src/styles/base.css` — the `@font-face` rules for the self-hosted fonts, the `--type-*` role shorthands and the base rules (page colours, links, focus ring)
+- The foundation specimens (Colors, Type, Spacing) are the page's Colors, Typography and Spacing views; the Brand specimens are the Logo and HexMotif sections of the showcase.
+- `src/components/` — Vue 3 components (see list below), one `.vue` file and `README.md` per component folder; `src/index.ts` exports them
+- `showcase/` — the page that shows every component; `npm run dev` serves it, `npm run build` builds the library into `dist/`
 - `assets/logo/` — all logo lockups; `assets/logo.svg` = primary horizontal
 - `fonts/` — Exo 2 (roman and italic), Onest and JetBrains Mono as variable `woff2`, Latin and Cyrillic subsets; licences in `fonts/LICENSE.txt`
 
@@ -60,4 +61,4 @@ No source component library exists, so this is a standard set sized to the produ
 - Logo usage: horizontal lockup in the app sidebar; symbol alone for favicon/avatars of the event; `-small` symbol variants for ≤32px; `-on-dark`/`-white` on navy; `-mono`/`-black` for single-color print.
 
 ## Fonts
-The brand supplied no font files; Exo 2, Onest and JetBrains Mono are substitutes (SIL OFL 1.1, from the google/fonts repository), subset to Latin, Latin Extended and Cyrillic and self-hosted in `fonts/` as variable `woff2`. Weights: Exo 2 100–900 (roman and italic), Onest 100–900, JetBrains Mono 100–800. They are declared in `tokens.json` (`type.fonts`) and in `components/bundle.css`; nothing is loaded from Google. Characters outside those ranges (CJK game titles, say) fall back to `system-ui`.
+The brand supplied no font files; Exo 2, Onest and JetBrains Mono are substitutes (SIL OFL 1.1, from the google/fonts repository), subset to Latin, Latin Extended and Cyrillic and self-hosted in `fonts/` as variable `woff2`. Weights: Exo 2 100–900 (roman and italic), Onest 100–900, JetBrains Mono 100–800. They are declared in `tokens.json` (`type.fonts`) and in `src/styles/base.css`; nothing is loaded from Google. Characters outside those ranges (CJK game titles, say) fall back to `system-ui`.
