@@ -2,11 +2,13 @@
 import readme from '../../README.md?raw'
 import Cover from '../Cover.vue'
 import Markdown from '../Markdown.vue'
+
+const overview = readme.replace('(assets/illustrations/README.md)', '(#brand)')
 </script>
 
 <template>
 	<Cover class="cover" />
-	<Markdown :source="readme" />
+	<Markdown :source="overview" />
 </template>
 
 <style scoped>

@@ -1,16 +1,29 @@
 <script setup lang="ts">
 import Section from '../Section.vue'
+import { themes } from '../tokens'
+import illustrationDoc from '../../assets/illustrations/README.md?raw'
+import catalogHeader from '../../assets/illustrations/catalog-header.svg?no-inline'
+import exchangesHeader from '../../assets/illustrations/exchanges-header.svg?no-inline'
+import historyHeader from '../../assets/illustrations/history-header.svg?no-inline'
+import resourcesHeader from '../../assets/illustrations/resources-header.svg?no-inline'
 
 const logo = (name: string) => new URL(`../../assets/logo/${name}.svg`, import.meta.url).href
 const logoDoc = import.meta.glob<string>('../../assets/logo/README.md', { query: '?raw', import: 'default', eager: true })['../../assets/logo/README.md']
 
 const hexRow1 = ['--player-1', '--player-2', '--territory-neutral', '--player-1', '--player-3', '--territory-neutral']
 const hexRow2 = ['--player-2', '--player-4', '--player-1', '--territory-neutral', '--player-3', '--player-4']
+
+const illustrations = [
+	{ label: 'История', href: `${historyHeader}#history-header` },
+	{ label: 'Каталог', href: `${catalogHeader}#catalog-header` },
+	{ label: 'Ресурсы', href: `${resourcesHeader}#resources-header` },
+	{ label: 'Обмены', href: `${exchangesHeader}#exchanges-header` },
+]
 </script>
 
 <template>
 	<h1 class="title">Brand</h1>
-	<p class="lead">The symbol, the lockups and the hexagon motif.</p>
+	<p class="lead">The symbol, logo lockups, hexagon motif and page header illustrations.</p>
 
 	<div class="stack">
 		<Section title="Logo" subtitle="Lockups and symbol variants" :doc="logoDoc">
@@ -40,6 +53,27 @@ const hexRow2 = ['--player-2', '--player-4', '--player-1', '--territory-neutral'
 				</div>
 				<p class="hexmotif__note">Clip with <code>--hex-clip</code>. The amber bar of the G is the accent stroke for progress and active states.</p>
 			</div>
+		</Section>
+
+		<Section title="Page header illustrations" :doc="illustrationDoc">
+			<table class="illustrations" aria-label="Page header illustrations in both themes">
+				<thead>
+					<tr>
+						<th class="illustrations__page" scope="col">Page</th>
+						<th v-for="theme in themes" :key="theme.id" class="illustrations__theme" scope="col">{{ theme.name }}</th>
+					</tr>
+				</thead>
+				<tbody>
+					<tr v-for="illustration in illustrations" :key="illustration.href">
+						<th scope="row">{{ illustration.label }}</th>
+						<td v-for="theme in themes" :key="theme.id" class="illustrations__sample" :data-theme="theme.id">
+							<svg width="216" height="70" viewBox="0 0 216 70" fill="none" aria-hidden="true">
+								<use :href="illustration.href" />
+							</svg>
+						</td>
+					</tr>
+				</tbody>
+			</table>
 		</Section>
 	</div>
 </template>
@@ -72,4 +106,21 @@ const hexRow2 = ['--player-2', '--player-4', '--player-1', '--territory-neutral'
 .hexmotif__tile--r2 { margin-left: 25px; margin-top: -12px; }
 .hexmotif__note { max-width: 200px; margin: 0; font: var(--type-body-sm); color: var(--text-muted); }
 .hexmotif__note code { font: 12px var(--font-mono); }
+
+.illustrations { width: 100%; table-layout: fixed; border-spacing: var(--space-1); }
+.illustrations th {
+	padding: var(--space-2);
+	font: var(--type-label);
+	color: var(--text-strong);
+	text-align: left;
+	overflow-wrap: anywhere;
+}
+.illustrations .illustrations__page { width: 24%; }
+.illustrations .illustrations__theme { text-align: center; }
+.illustrations__sample {
+	padding: var(--space-1) var(--space-2);
+	background: var(--surface-page);
+	border: 1px solid var(--border-subtle);
+}
+.illustrations__sample svg { display: block; width: 100%; height: auto; max-width: 216px; margin-inline: auto; }
 </style>

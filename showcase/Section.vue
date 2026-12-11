@@ -15,7 +15,7 @@ const showDoc = ref(false)
 				<p v-if="subtitle" class="section__subtitle">{{ subtitle }}</p>
 			</div>
 			<button v-if="doc" class="section__toggle" type="button" :aria-expanded="showDoc" @click="showDoc = !showDoc">
-				{{ showDoc ? 'Скрыть доки' : 'Доки' }}
+				{{ showDoc ? 'Hide docs' : 'Docs' }}
 			</button>
 		</header>
 		<div class="section__body"><slot /></div>

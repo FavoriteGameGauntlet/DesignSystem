@@ -43,7 +43,7 @@ No source component library exists, so this is a standard set sized to the produ
 - **Type:** Display = **Exo 2** 700–800, uppercase, +0.04em tracking — closest Google match to the squared, wide wordmark. Body = **Onest** (good Cyrillic). Numbers/codes = **JetBrains Mono**. Big stats use Exo 2 800.
 - **Motif:** the pointy-top **hexagon** from the symbol is the territory tile, the avatar shape and the map grid (`--hex-clip`). The **short amber bar** from the G is reused as: card top accent, active-tab underline, active nav marker.
 - **Backgrounds:** flat color. No gradients, no textures, no full-bleed photography by default. Only exception: diagonal hatching marks contested territories and empty cover placeholders.
-- **Imagery:** game cover art (16:9) supplied by the user; no brand illustration exists.
+- **Imagery:** use player-supplied game covers (16:9) for games. See the [Brand illustration guide](assets/illustrations/README.md).
 - **Corner radii:** soft, matching the rounded hex corners — 3 / 6 (buttons, inputs) / 10 / 14 (cards) / 20 (dialogs) / pill (tags, progress).
 - **Cards:** white (or navy-800), 14px radius, 1px `--border-subtle`, `--shadow-1`; interactive cards lift 2px to `--shadow-2` on hover. Optional accent bar at the top-left.
 - **Borders:** 1.5px default, 2px for outline buttons and checkboxes.
