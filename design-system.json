@@ -29,7 +29,6 @@
   "lastChange": {
     "by": "Jegern",
     "at": "2026-11-09T19:45:00Z",
-    "via": "Claude Code",
     "note": "Self-hosted fonts (Latin + Cyrillic) replace Google Fonts; removed shadow-hard; clarified amber vs player 1; README fixes; deleted the leftover migration notes (SKILL.from-standalone.md, COMPONENTS.md, MIGRATION-REPORT.md); removed the Event App demo (ui_kits/event-app and its preview card)."
   },
   "libraries": [
