@@ -21,6 +21,7 @@
 	},
 	"scripts": {
 		"dev": "vite",
+		"export:triggers": "node scripts/export-triggers.mjs",
 		"build": "vue-tsc --noEmit && vite build && vue-tsc -p tsconfig.build.json",
 		"typecheck": "vue-tsc --noEmit"
 	},

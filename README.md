@@ -55,7 +55,7 @@ No source component library exists, so this is a standard set sized to the produ
 - **Layout:** fixed 248px sidebar + 64px top bar in-app; content max 1200px; 4px spacing grid.
 
 ## Iconography
-- No icon set was provided. Substitute: **Lucide** (2px stroke, rounded joins — matches the softened hex corners) through the `Icon` component (CSS mask, inherits `currentColor`). The 15 glyphs the system uses are inlined in `Icon`; any other Lucide 0.460.0 name falls back to loading from `unpkg.com`, so add the glyph to `Icon` before shipping with it.
+- The `Icon` component paints a 24 × 24 mask in the text colour with a 2-unit stroke and rounded joins. It bundles 15 Lucide glyphs and the [FGG trigger family](src/components/Icon/README.md#game-triggers). Other Lucide 0.460.0 names load from `unpkg.com`. Inline any additional glyphs before shipping.
 - Common glyphs: `map`, `gamepad-2`, `trophy`, `flag` (capture), `hexagon` (territory), `clock`, `bell`, `plus`, `x`, `check`.
 - No emoji, no unicode glyphs as icons (except the × in Tag remove).
 - Logo usage: horizontal lockup in the app sidebar; symbol alone for favicon/avatars of the event; `-small` symbol variants for ≤32px; `-on-dark`/`-white` on navy; `-mono`/`-black` for single-color print.
