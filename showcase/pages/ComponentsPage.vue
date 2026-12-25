@@ -57,7 +57,7 @@ const jump = (group: string) => document.getElementById(`components-${group}`)?.
 	<section id="components-Core" class="group">
 		<h2 class="group__title">Core</h2>
 		<div class="grid">
-			<Section title="Icon" subtitle="Interface and trigger glyphs in text colour" :doc="doc('Icon')">
+			<Section title="Icon" subtitle="Interface, navigation and trigger glyphs in text colour" :doc="doc('Icon')">
 				<div class="row">
 					<Icon name="trophy" :size="20" />
 					<Icon name="map" :size="24" />
@@ -65,7 +65,11 @@ const jump = (group: string) => document.getElementById(`components-${group}`)?.
 					<Icon name="flag" :size="24" color="var(--accent)" />
 					<Icon name="hexagon" :size="32" color="var(--player-3)" />
 				</div>
-				<div class="row triggers">
+				<div class="row icons">
+					<span class="destination"><Icon name="nav-history" :size="20" />История</span>
+					<span class="destination"><Icon name="nav-manual-change" :size="20" />Ручное изменение</span>
+				</div>
+				<div class="row icons">
 					<Icon v-for="name in Object.keys(triggerGlyphs)" :key="name" :name="name" :size="18" :title="name" />
 				</div>
 			</Section>
@@ -323,7 +327,8 @@ const jump = (group: string) => document.getElementById(`components-${group}`)?.
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(440px, 1fr)); gap: var(--space-4); align-items: start; }
 
 .row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); }
-.triggers { margin-top: var(--space-4); }
+.icons { margin-top: var(--space-4); }
+.destination { display: inline-flex; align-items: center; gap: var(--space-2); font: var(--type-label); text-transform: uppercase; letter-spacing: var(--tracking-label); }
 .row--top { align-items: flex-start; }
 .col { display: flex; flex-direction: column; gap: var(--space-3); }
 .col--lg { gap: var(--space-5); }

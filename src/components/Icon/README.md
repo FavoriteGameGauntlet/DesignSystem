@@ -8,7 +8,7 @@ The icon inherits the text colour through a CSS mask.
 
 | Prop | Type | Default | Notes |
 |---|---|---|---|
-| `name` | string | — | Lucide or FGG trigger name in kebab-case |
+| `name` | string | — | Lucide or FGG icon name in kebab-case |
 | `size` | number | `20` | Square size in px |
 | `color` | string | `currentColor` | Any CSS colour |
 
@@ -17,6 +17,12 @@ The icon inherits the text colour through a CSS mask.
 - Fifteen Lucide glyphs are built in and need no network: `map`, `gamepad-2`, `trophy`, `bell`, `hexagon`, `clock`, `flag`, `plus`, `search`, `x`, `check`, `chevron-down`, `settings`, `heart`, `arrow-right`. Any other Lucide name loads from the CDN (`lucide-static` 0.460.0 on unpkg), so it needs network access.
 - The glyph is a mask, so it takes the surrounding text colour; pass `color` to override.
 - Decorative by default (`aria-hidden`): put the meaning in a label next to it.
+
+## Sidebar navigation
+
+Use `nav-history` for «История» (a scroll) and `nav-manual-change` for «Ручное изменение» (a quill). Reserve these icons for destinations. Use `clock` for elapsed time, `pencil` for editing and `trigger-manual-granted` for the event.
+
+Edit [navigationGlyphs.ts](navigationGlyphs.ts) and check both themes with and without labels. The sidebar draws the 24 × 24 artwork at 20 px in an 18 px slot. Run `npm run export:navigation` after the library build to generate the standalone SVGs in `dist/navigation/`.
 
 ## Game triggers
 
