@@ -20,7 +20,7 @@ The icon inherits the text colour through a CSS mask.
 
 ## Sidebar navigation
 
-Use `nav-history` for «История» (a scroll) and `nav-manual-change` for «Ручное изменение» (a quill). Reserve these icons for destinations. Use `clock` for elapsed time, `pencil` for editing and `trigger-manual-granted` for the event.
+Use `nav-history` for «История» (a branch with an arrow and hexagonal event nodes) and `nav-manual-change` for «Ручное изменение» (a quill drawing a line). Reserve these icons for destinations. Use `clock` for elapsed time, `pencil` for editing and `trigger-manual-granted` for the event.
 
 Edit [navigationGlyphs.ts](navigationGlyphs.ts) and check both themes with and without labels. The sidebar draws the 24 × 24 artwork at 20 px in an 18 px slot. Run `npm run export:navigation` after the library build to generate the standalone SVGs in `dist/navigation/`.
 
