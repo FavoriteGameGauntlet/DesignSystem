@@ -1,8 +1,10 @@
 <script setup lang="ts">
 import { computed } from 'vue'
-import { GLYPHS } from './glyphs'
+import { GLYPHS, iconSvg } from './glyphs'
+import { navigationGlyphs } from './navigationGlyphs'
+import { triggerGlyphs } from './triggerGlyphs'
 
-// Any Lucide name that is not inlined in glyphs.ts loads from the CDN.
+// Any other Lucide name loads from the CDN.
 const CDN = 'https://unpkg.com/lucide-static@0.460.0/icons/'
 
 const props = withDefaults(defineProps<{ name: string; size?: number; color?: string }>(), {
@@ -11,13 +13,9 @@ const props = withDefaults(defineProps<{ name: string; size?: number; color?: st
 })
 
 const mask = computed(() => {
-	const glyph = GLYPHS[props.name]
+	const glyph = navigationGlyphs[props.name] ?? triggerGlyphs[props.name] ?? GLYPHS[props.name]
 	if (!glyph) return `url("${CDN}${props.name}.svg") center/contain no-repeat`
-	const svg =
-		'<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' +
-		glyph +
-		'</svg>'
-	return `url("data:image/svg+xml,${encodeURIComponent(svg)}") center/contain no-repeat`
+	return `url("data:image/svg+xml,${encodeURIComponent(iconSvg(glyph))}") center/contain no-repeat`
 })
 </script>
 
